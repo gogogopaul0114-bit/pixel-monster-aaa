@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "description": "Project Pixel Tamer - 8 大屬性相剋倍率表 (完全對稱平衡模型: 每屬性 2 剋制 / 2 被抗 / 2 弱點 / 2 抗性)",
+  "effectiveness_labels": {
+    "2.0": {
+      "label_zh": "效果絕佳！",
+      "label_en": "Super Effective!",
+      "ui_color": "#FFD166"
+    },
+    "1.0": {
+      "label_zh": "",
+      "label_en": "",
+      "ui_color": "#FFFFFF"
+    },
+    "0.5": {
+      "label_zh": "效果微弱...",
+      "label_en": "Not Very Effective...",
+      "ui_color": "#94A3B8"
+    }
+  },
+  "types": {
+    "fire": {
+      "index": 0,
+      "name_zh": "火",
+      "name_en": "Fire",
+      "color_hex": "#E85D4A",
+      "icon_index": 0
+    },
+    "water": {
+      "index": 1,
+      "name_zh": "水",
+      "name_en": "Water",
+      "color_hex": "#3B8BEB",
+      "icon_index": 1
+    },
+    "grass": {
+      "index": 2,
+      "name_zh": "草",
+      "name_en": "Grass",
+      "color_hex": "#4EBA6F",
+      "icon_index": 2
+    },
+    "electric": {
+      "index": 3,
+      "name_zh": "雷",
+      "name_en": "Electric",
+      "color_hex": "#F4C430",
+      "icon_index": 3
+    },
+    "wind": {
+      "index": 4,
+      "name_zh": "風",
+      "name_en": "Wind",
+      "color_hex": "#7AD3C8",
+      "icon_index": 4
+    },
+    "rock": {
+      "index": 5,
+      "name_zh": "岩",
+      "name_en": "Rock",
+      "color_hex": "#A68563",
+      "icon_index": 5
+    },
+    "light": {
+      "index": 6,
+      "name_zh": "光",
+      "name_en": "Light",
+      "color_hex": "#FFF2A6",
+      "icon_index": 6
+    },
+    "dark": {
+      "index": 7,
+      "name_zh": "暗",
+      "name_en": "Dark",
+      "color_hex": "#7A5BA8",
+      "icon_index": 7
+    }
+  },
+  "matrix": {
+    "fire": {
+      "fire": 1.0,
+      "water": 0.5,
+      "grass": 2.0,
+      "electric": 1.0,
+      "wind": 1.0,
+      "rock": 0.5,
+      "light": 1.0,
+      "dark": 2.0
+    },
+    "water": {
+      "fire": 2.0,
+      "water": 1.0,
+      "grass": 0.5,
+      "electric": 0.5,
+      "wind": 1.0,
+      "rock": 2.0,
+      "light": 1.0,
+      "dark": 1.0
+    },
+    "grass": {
+      "fire": 0.5,
+      "water": 2.0,
+      "grass": 1.0,
+      "electric": 1.0,
+      "wind": 0.5,
+      "rock": 2.0,
+      "light": 1.0,
+      "dark": 1.0
+    },
+    "electric": {
+      "fire": 1.0,
+      "water": 2.0,
+      "grass": 1.0,
+      "electric": 1.0,
+      "wind": 2.0,
+      "rock": 0.5,
+      "light": 0.5,
+      "dark": 1.0
+    },
+    "wind": {
+      "fire": 1.0,
+      "water": 1.0,
+      "grass": 2.0,
+      "electric": 0.5,
+      "wind": 1.0,
+      "rock": 1.0,
+      "light": 2.0,
+      "dark": 0.5
+    },
+    "rock": {
+      "fire": 2.0,
+      "water": 0.5,
+      "grass": 0.5,
+      "electric": 2.0,
+      "wind": 1.0,
+      "rock": 1.0,
+      "light": 1.0,
+      "dark": 1.0
+    },
+    "light": {
+      "fire": 1.0,
+      "water": 1.0,
+      "grass": 1.0,
+      "electric": 2.0,
+      "wind": 0.5,
+      "rock": 1.0,
+      "light": 0.5,
+      "dark": 2.0
+    },
+    "dark": {
+      "fire": 0.5,
+      "water": 1.0,
+      "grass": 1.0,
+      "electric": 1.0,
+      "wind": 2.0,
+      "rock": 1.0,
+      "light": 2.0,
+      "dark": 0.5
+    }
+  }
+}

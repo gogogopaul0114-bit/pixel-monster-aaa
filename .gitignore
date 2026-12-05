@@ -1,0 +1,21 @@
+﻿# === Godot 4 引擎快取 ===
+.godot/
+.import/
+*.translation
+*.mono/
+data_*/
+
+# === 打包輸出與本機存檔 ===
+builds/
+export_presets.cfg
+saves/
+save_slot_*.json
+
+# === 作業系統與編輯器暫存 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*.xlsx
+.vscode/
+.idea/
