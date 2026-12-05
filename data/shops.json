@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "shops": [
+    {
+      "id": "shop_dawnleaf_general",
+      "name_zh": "晨露雜貨舖",
+      "owner_npc_id": "npc_merchant_mira",
+      "sell_rate": 0.5,
+      "tiers": [
+        {
+          "tier": 1,
+          "required_flag": "",
+          "items": ["item_potion", "item_antidote", "orb_basic", "gear_novice_charm"]
+        },
+        {
+          "tier": 2,
+          "required_flag": "flag_shop_tier2",
+          "items": ["item_paralyze_heal", "item_hi_potion", "item_panacea", "item_escape_rope", "item_revive_feather", "orb_great", "orb_element_rock", "gear_power_ring", "gear_iron_brooch", "gear_aether_band"]
+        },
+        {
+          "tier": 3,
+          "required_flag": "flag_shop_tier3",
+          "items": ["item_max_potion", "orb_ultra", "gear_lucky_bell", "gear_hawkeye_pendant", "gear_legend_emblem"]
+        }
+      ]
+    }
+  ]
+}
