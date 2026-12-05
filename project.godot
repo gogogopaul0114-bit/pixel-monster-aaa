@@ -17,6 +17,8 @@ config/icon="res://icon.svg"
 
 [autoload]
 
+EventBus="*res://src/core/event_bus.gd"
+GameState="*res://src/core/game_state.gd"
 InputManager="*res://src/core/input_manager.gd"
 CameraManager="*res://src/core/camera_manager.gd"
 
