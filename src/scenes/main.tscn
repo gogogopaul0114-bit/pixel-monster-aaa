@@ -1,8 +1,6 @@
 [gd_scene format=3 uid="uid://coiw8b0p2v5md"]
 
-[node name="Main" type="Node2D" unique_id=1123902953]
+[ext_resource type="Script" uid="uid://sqlqo1xlb40p" path="res://src/scenes/main.gd" id="1_kkvs4"]
 
-[node name="Label" type="Label" parent="." unique_id=1258036546]
-offset_right = 40.0
-offset_bottom = 23.0
-text = "Project Pixel Tamer - Phase 1.1 Ready"
+[node name="Main" type="Node2D" unique_id=1123902953]
+script = ExtResource("1_kkvs4")
